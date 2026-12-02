@@ -71,7 +71,7 @@ By default all users of the HACC can use the GPUs using ROCm and the FPGAs using
 * [Contact](docs/contact.md)
 * [Terminology](docs/terminology.md)
 
-# Acknowledgment and citation
+## Acknowledgment and citation
 
 We encourage ETHZ-HACC users to acknowledge the support provided by AMD and ETH Zürich for their research in presentations, papers, posters, and press releases. Please use the following acknowledgment statement or similar.
 
