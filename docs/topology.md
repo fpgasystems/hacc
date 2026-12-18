@@ -51,17 +51,17 @@ Our servers are split in two main groups: **build servers and experiment servers
       <td></td>
     </tr>
     <tr class="tg-0pky" align="center">
-      <td>hacc-gpu-v80-[01:02]           </br>
+      <td>hacc-gpu-v80-[01:02]           <br>
           hacc-gpu-v80-[03:04]           </td>
       <td>&nbsp;                         </td>
       <td>&nbsp;                         </td>
       <td>&nbsp;                         </td>
       <td>&nbsp;                         </td>
-      <td>&#9679; </br>  &#9679;         </td>
-      <td>{&#9679; &#9679; &#9679; &#9679;}</br>
+      <td>&#9679; <br>  &#9679;         </td>
+      <td>{&#9679; &#9679; &#9679; &#9679;}<br>
           {&#9679; &#9679;} {&#9679; &#9679;}</td>
       <td>&nbsp;                         </td>
-      <td>&#9679; </br>  &#9679;         </td>
+      <td>&#9679; <br>  &#9679;         </td>
     </tr>
     <tr class="tg-0pky" align="center">
       <td>hacc-gpu-u55c-01               </td>
